@@ -1,0 +1,26 @@
+/* Comment */
+* { text-align: center; }
+
+#mainTopic { color:blue; font-family: Georgia; }
+
+h2,h3 { font-family: Georgia; }
+
+.content { color: white; background-color: cornflowerblue; }
+
+button { color: azure; background-color: purple; }
+
+button:hover {color: blue; background-color: yellow; }
+
+p:nth-of-type(2n+1){ color:yellow; }
+
+h1::first-letter { color: red; }
+
+#yes:checked + label { color:darkgreen; }
+
+/*
+Order by specificity:
+#mainContent (specificity value: 100)
+div .main (specificity value: 011)
+.main (specificity value:010)
+h1 (specificity value:001)
+*/
